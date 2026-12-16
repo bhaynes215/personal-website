@@ -1,0 +1,35 @@
+import Markdown from "react-markdown";
+import Image from "next/image";
+import type { ReactNode } from "react";
+import type { Entry } from "@/lib/content";
+import { Schedule } from "./schedule";
+
+export function Prompt({ children }: { children: ReactNode }) {
+  return <span className="prompt">{children}</span>;
+}
+
+export function Article({ entry, children }: { entry: Entry; children?: ReactNode }) {
+  return <article className="story">
+    <header>
+      <h1>{entry.title}</h1>
+      {entry.role && <p>{entry.role}</p>}
+      {entry.status && <p className="status">{entry.status}</p>}
+      {entry.date && <time dateTime={entry.date}>{entry.date}</time>}
+    </header>
+    <div className="prose">
+      <Markdown components={{
+        p: ({ children }) => {
+          if (children === "[schedule]") return <Schedule />;
+          if (typeof children === 'string' && children.startsWith('{{') && children.endsWith('}}')) {
+            return <p><Prompt>{children.slice(2, -2)}</Prompt></p>;
+          }
+          return <p>{children}</p>;
+        },
+        img: ({ src, alt }) => typeof src === 'string' ?
+          <Image src={src} alt={alt ?? ''} width={1280} height={800}
+            sizes="(max-width: 760px) 100vw, 52vw" unoptimized={!src.startsWith('/')} /> : null,
+      }}>{entry.body}</Markdown>
+      {children}
+    </div>
+  </article>;
+}

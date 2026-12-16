@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.vercel/
+.impeccable/config.local.json
+.impeccable/build/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.agents/skills/impeccable/
+.codex/hooks.json

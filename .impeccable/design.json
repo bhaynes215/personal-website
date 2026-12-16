@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T02:51:41Z",
+  "title": "Design System: Brennan Haynes",
+  "extensions": {
+    "colorMeta": {
+      "red": {
+        "role": "primary",
+        "displayName": "Vermilion",
+        "canonical": "#c32c12",
+        "tonalRamp": [
+          "oklch(15% 0.0468 32)",
+          "oklch(26% 0.0864 32)",
+          "oklch(38% 0.1314 32)",
+          "oklch(49% 0.1710 32)",
+          "oklch(61% 0.1800 32)",
+          "oklch(72% 0.1332 32)",
+          "oklch(84% 0.0720 32)",
+          "oklch(95% 0.0234 32)"
+        ]
+      },
+      "prompt": {
+        "role": "secondary",
+        "displayName": "Brick",
+        "canonical": "#8e280f",
+        "tonalRamp": [
+          "oklch(15% 0.0364 35)",
+          "oklch(26% 0.0672 35)",
+          "oklch(38% 0.1022 35)",
+          "oklch(49% 0.1330 35)",
+          "oklch(61% 0.1400 35)",
+          "oklch(72% 0.1036 35)",
+          "oklch(84% 0.0560 35)",
+          "oklch(95% 0.0182 35)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Silver paper",
+        "canonical": "#f2f2f4",
+        "tonalRamp": [
+          "oklch(15% 0.0010 285)",
+          "oklch(26% 0.0019 285)",
+          "oklch(38% 0.0029 285)",
+          "oklch(49% 0.0038 285)",
+          "oklch(61% 0.0040 285)",
+          "oklch(72% 0.0030 285)",
+          "oklch(84% 0.0016 285)",
+          "oklch(95% 0.0005 285)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#080809",
+        "tonalRamp": [
+          "oklch(15% 0.0013 285)",
+          "oklch(26% 0.0024 285)",
+          "oklch(38% 0.0037 285)",
+          "oklch(49% 0.0047 285)",
+          "oklch(61% 0.0050 285)",
+          "oklch(72% 0.0037 285)",
+          "oklch(84% 0.0020 285)",
+          "oklch(95% 0.0007 285)"
+        ]
+      },
+      "name": {
+        "role": "neutral",
+        "displayName": "Black",
+        "canonical": "#020203",
+        "tonalRamp": [
+          "oklch(15% 0.0013 285)",
+          "oklch(26% 0.0024 285)",
+          "oklch(38% 0.0037 285)",
+          "oklch(49% 0.0047 285)",
+          "oklch(61% 0.0050 285)",
+          "oklch(72% 0.0037 285)",
+          "oklch(84% 0.0020 285)",
+          "oklch(95% 0.0007 285)"
+        ]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Silver ground",
+        "canonical": "#e3e3e6",
+        "tonalRamp": [
+          "oklch(15% 0.0013 285)",
+          "oklch(26% 0.0024 285)",
+          "oklch(38% 0.0037 285)",
+          "oklch(49% 0.0047 285)",
+          "oklch(61% 0.0050 285)",
+          "oklch(72% 0.0037 285)",
+          "oklch(84% 0.0020 285)",
+          "oklch(95% 0.0007 285)"
+        ]
+      },
+      "caption": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#515154",
+        "tonalRamp": [
+          "oklch(15% 0.0013 285)",
+          "oklch(26% 0.0024 285)",
+          "oklch(38% 0.0037 285)",
+          "oklch(49% 0.0047 285)",
+          "oklch(61% 0.0050 285)",
+          "oklch(72% 0.0037 285)",
+          "oklch(84% 0.0020 285)",
+          "oklch(95% 0.0007 285)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The cover name."
+      },
+      "directory": {
+        "displayName": "Directory",
+        "purpose": "The three section links."
+      },
+      "entry": {
+        "displayName": "Entry",
+        "purpose": "Direct links to stories."
+      },
+      "utility": {
+        "displayName": "Utility",
+        "purpose": "Journal, profiles and résumé on the cover."
+      },
+      "index": {
+        "displayName": "Index",
+        "purpose": "Interior section titles."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Story titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Row titles and empty headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Story paragraphs."
+      },
+      "prompt": {
+        "displayName": "Prompt",
+        "purpose": "Editable draft prompts."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "print",
+        "value": ".65s ease-out",
+        "purpose": "Fade the paper masks with delays of 0, 90 and 180ms."
+      },
+      {
+        "name": "exposures",
+        "value": ".25s ease-out",
+        "purpose": "Dim the other pairs."
+      },
+      {
+        "name": "transform",
+        "value": ".32s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Stretch the registration mark and move arrows."
+      },
+      {
+        "name": "color",
+        "value": ".16s",
+        "purpose": "Change active link color."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "700px"
+      },
+      {
+        "name": "desktop",
+        "value": "701px"
+      },
+      {
+        "name": "wide",
+        "value": "31/20"
+      },
+      {
+        "name": "compact",
+        "value": "5/4"
+      },
+      {
+        "name": "portrait",
+        "value": "9/10"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Utilities",
+      "kind": "nav",
+      "refersTo": "mast",
+      "description": "Direct access to writing, profiles and résumé.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"More\"><a class=\"ds-link\" href=\"/journal\">Journal</a><a class=\"ds-link\" href=\"https://www.instagram.com/rana.liftzz/\">Instagram <svg class=\"ds-arrow\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"><path d=\"M3 21 20 4M5 4h15v15\"/></svg></a><a class=\"ds-link\" href=\"/contact#linkedin\">LinkedIn <svg class=\"ds-arrow\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"><path d=\"M3 21 20 4M5 4h15v15\"/></svg></a><a class=\"ds-link\" href=\"/contact#resume\">Résumé <svg class=\"ds-arrow\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"><path d=\"M3 21 20 4M5 4h15v15\"/></svg></a></nav>",
+      "css": ".ds-nav{color:var(--ink,#080809);background:var(--paper,#f2f2f4);font-family:\"Inter Variable\",\"Helvetica Neue\",sans-serif;display:flex;flex-wrap:wrap;gap:0 2.45vw;justify-content:space-between;font-size:clamp(.875rem,3.98vw,1.25rem);font-weight:680;line-height:1.2;letter-spacing:-.035em}.ds-nav .ds-link{padding:.5rem 0;white-space:nowrap}.ds-nav .ds-arrow{width:.71em;height:.71em}.ds-link{color:inherit;text-decoration:none}.ds-link:is(:hover,:focus-visible,:active){color:var(--red,#c32c12)}.ds-link:focus-visible{outline:3px solid var(--red,#c32c12);outline-offset:4px}.ds-arrow{width:.7em;height:.7em;vertical-align:.01em}@media(prefers-reduced-motion:no-preference){.ds-link,.ds-arrow{transition:transform .32s cubic-bezier(.16,1,.3,1),color .16s}.ds-link:is(:hover,:focus-visible):not(.ds-back) .ds-arrow{transform:translate(.055em,-.055em)}}"
+    },
+    {
+      "name": "Directory section",
+      "kind": "nav",
+      "refersTo": "directory",
+      "description": "A section link and its individual stories on a narrow screen.",
+      "html": "<section class=\"ds-group\"><h2><a class=\"ds-link\" href=\"/projects\">Projects <svg class=\"ds-arrow\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"><path d=\"M3 21 20 4M5 4h15v15\"/></svg></a></h2><div><a class=\"ds-link\" href=\"/projects/xr-lab-tour\">XR Lab Tour</a><a class=\"ds-link\" href=\"/projects/durra\">Durra</a></div></section>",
+      "css": ".ds-group{color:var(--ink,#080809);background:var(--paper,#f2f2f4);font-family:\"Inter Variable\",\"Helvetica Neue\",sans-serif;position:relative;border-top:1px solid;padding:3.2vw 0 4vw}.ds-group:before{content:\"\";position:absolute;left:1px;top:0;background:var(--red,#c32c12);width:3px;height:.9rem;transform:translate(-50%,-50%)}.ds-group:is(:hover,:focus-within):before{transform:translate(-50%,-50%) scaleY(1.5)}.ds-group h2{margin:0 0 0 -.045em;font-size:clamp(2rem,9.4vw,3.2rem);font-weight:825;letter-spacing:-.04em;line-height:1.09}.ds-group:is(:hover,:focus-within) h2{color:var(--red,#c32c12)}.ds-group h2 a{display:flex;align-items:center;justify-content:space-between}.ds-group h2 .ds-arrow{width:.63em;height:.63em}.ds-group div{display:flex;flex-wrap:wrap;gap:0 4vw;margin-top:1.4vw;font-size:clamp(1rem,4.36vw,1.25rem);line-height:1.18;letter-spacing:-.04em;font-weight:495}.ds-group div a{padding:.26rem 0}.ds-link{color:inherit;text-decoration:none}.ds-link:is(:hover,:focus-visible,:active){color:var(--red,#c32c12)}.ds-link:focus-visible{outline:3px solid var(--red,#c32c12);outline-offset:4px}.ds-arrow{width:.7em;height:.7em;vertical-align:.01em}@media(prefers-reduced-motion:no-preference){.ds-link,.ds-arrow{transition:transform .32s cubic-bezier(.16,1,.3,1),color .16s}.ds-link:is(:hover,:focus-visible):not(.ds-back) .ds-arrow{transform:translate(.055em,-.055em)}}"
+    },
+    {
+      "name": "Index row",
+      "kind": "custom",
+      "refersTo": "row",
+      "description": "One linked title and role in the phone layout.",
+      "html": "<a class=\"ds-row ds-link\" href=\"/experience/tesla\"><h2>Tesla</h2><div>Material Flow Engineering</div><svg class=\"ds-arrow\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"><path d=\"M3 21 20 4M5 4h15v15\"/></svg></a>",
+      "css": ".ds-link.ds-row{color:var(--ink,#080809);background:var(--paper,#f2f2f4);font-family:\"Inter Variable\",\"Helvetica Neue\",sans-serif;display:grid;grid-template-columns:1fr auto;gap:.55rem;align-items:center;border-bottom:1px solid var(--ink,#080809);padding:clamp(1.65rem,3vw,5rem) 0;font-size:clamp(1.1rem,1.6vw,2rem);line-height:1.35;letter-spacing:-.03em}.ds-row h2{font:805 2.5rem/.99 var(--tight,\"Inter Tight Variable\",\"Helvetica Neue\",sans-serif);letter-spacing:-.025em;margin:0}.ds-row div{grid-column:1}.ds-row .ds-arrow{grid-area:1/2;width:1.5rem;height:1.5rem}.ds-link{color:inherit;text-decoration:none}.ds-link:is(:hover,:focus-visible,:active){color:var(--red,#c32c12)}.ds-link:focus-visible{outline:3px solid var(--red,#c32c12);outline-offset:4px}.ds-arrow{width:.7em;height:.7em;vertical-align:.01em}@media(prefers-reduced-motion:no-preference){.ds-link,.ds-arrow{transition:transform .32s cubic-bezier(.16,1,.3,1),color .16s}.ds-link:is(:hover,:focus-visible):not(.ds-back) .ds-arrow{transform:translate(.055em,-.055em)}}"
+    },
+    {
+      "name": "Back link",
+      "kind": "nav",
+      "refersTo": "back",
+      "description": "Return to the current section.",
+      "html": "<a class=\"ds-back ds-link\" href=\"/projects\"><svg class=\"ds-arrow\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3.5\"><path d=\"M3 21 20 4M5 4h15v15\"/></svg> Projects</a>",
+      "css": ".ds-link.ds-back{color:var(--ink,#080809);background:var(--paper,#f2f2f4);font-family:\"Inter Variable\",\"Helvetica Neue\",sans-serif;display:inline-block;font-size:clamp(1.05rem,2vw,2.8rem);font-weight:700;letter-spacing:-.04em}.ds-back .ds-arrow{transform:rotate(180deg)}.ds-link{color:inherit;text-decoration:none}.ds-link:is(:hover,:focus-visible,:active){color:var(--red,#c32c12)}.ds-link:focus-visible{outline:3px solid var(--red,#c32c12);outline-offset:4px}.ds-arrow{width:.7em;height:.7em;vertical-align:.01em}@media(prefers-reduced-motion:no-preference){.ds-link,.ds-arrow{transition:transform .32s cubic-bezier(.16,1,.3,1),color .16s}.ds-link:is(:hover,:focus-visible):not(.ds-back) .ds-arrow{transform:translate(.055em,-.055em)}}"
+    },
+    {
+      "name": "Draft prompt",
+      "kind": "custom",
+      "refersTo": "prompt",
+      "description": "An editable request for missing details.",
+      "html": "<span class=\"ds-prompt\">Add your exact title, dates and location.</span>",
+      "css": ".ds-prompt{color:var(--ink,#080809);background:var(--paper,#f2f2f4);font-family:\"Inter Variable\",\"Helvetica Neue\",sans-serif;display:block;color:#8e280f;font-size:clamp(1rem,1.15vw,1.35rem);line-height:1.4;font-weight:520;letter-spacing:-.015em;text-wrap:pretty}.ds-prompt:before{content:\"[ \"}.ds-prompt:after{content:\" ]\"}"
+    },
+    {
+      "name": "Sample schedule",
+      "kind": "input",
+      "refersTo": "schedule",
+      "description": "A radio choice changes the illustrative workout time.",
+      "html": "<fieldset class=\"ds-schedule\"><legend>Try a sample day</legend>Choose when you’re busy to see where a workout fits.<div class=\"ds-switch\"><label><input type=\"radio\" name=\"ds-day\" checked>Busy morning</label><label><input type=\"radio\" name=\"ds-day\">Busy evening</label></div><div aria-live=\"polite\"><dl><div><dt>7 AM</dt><dd>Busy</dd></div><div><dt>6 PM</dt><dd>Workout</dd></div></dl><dl><div><dt>7 AM</dt><dd>Workout</dd></div><div><dt>6 PM</dt><dd>Busy</dd></div></dl></div><small>Illustrative schedule. Durra’s actual interface and scheduling logic may differ.</small></fieldset>",
+      "css": ".ds-schedule{color:var(--ink,#080809);background:var(--paper,#f2f2f4);font-family:\"Inter Variable\",\"Helvetica Neue\",sans-serif;border:0;min-width:0;padding:1.2em 0;margin:0;font-size:.92em;line-height:1.5;letter-spacing:-.023em}.ds-schedule legend{padding:0;font-size:1.2em;font-weight:730}.ds-switch{display:flex;flex-wrap:wrap;gap:0 1.2em;margin:.6rem 0}.ds-switch label{display:flex;align-items:center;gap:.35em;min-height:44px;cursor:pointer}.ds-switch input{accent-color:var(--red,#c32c12);margin:0;width:.94em;height:.94em}.ds-switch input:is(:hover,:focus-visible,:active){cursor:pointer}.ds-schedule dl{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid;font-variant-numeric:tabular-nums}.ds-schedule dl div{padding:.6em}.ds-schedule dd{margin:0;font-weight:720}.ds-schedule dl:first-child div:last-child,.ds-schedule dl:last-child div:first-child{color:var(--paper,#f2f2f4);background:var(--ink,#080809)}.ds-schedule:not(:has(label:last-child input:checked)) dl:last-child,.ds-schedule:has(label:last-child input:checked) dl:first-child{display:none}.ds-schedule small{font-size:max(.875rem,.78em);color:#515154}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Time Study",
+    "overview": "Six exposures of one stride run across the page beneath Brennan’s name. A thin line below the image carries three vermilion marks, one for each pair of exposures. The same line and mark reappear at the start of a story.\n\nThe cover reads like a print on silver paper. Experience, Projects and Interests share one type scale. Visitors can open any section or go straight to an individual story.",
+    "keyCharacteristics": [
+      "A tightly set name spanning the page",
+      "Monochrome motion studies with soft edges",
+      "Open indexes with equal emphasis on all three subjects",
+      "Fine ink rules crossed by short vermilion marks"
+    ],
+    "rules": [
+      {
+        "name": "The Equal Emphasis Rule",
+        "body": "Give all three sections the same heading weight, link treatment and path to individual stories.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do give focused links a 3px vermilion outline with a 4px offset.",
+      "Do underline links within prose and keep the underline 0.18em below the text.",
+      "Do keep missing information explicit with bracketed prompts."
+    ],
+    "donts": [
+      "Don't give one project a larger heading than the other entries.",
+      "Don't rely on the exposure animation to reveal a link or its meaning.",
+      "Don't present the illustrative schedule as a product screenshot."
+    ]
+  }
+}
