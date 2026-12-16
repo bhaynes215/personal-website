@@ -1,6 +1,6 @@
 ---
 title: XR Lab Tour
-order: 1
+order: 2
 role: Extended reality
 summary: An interactive handheld augmented reality tour of the Georgia Tech XR Makerspace, built with Unity, AR Foundation, and ARKit.
 ---
@@ -9,6 +9,8 @@ XR Lab Tour is a handheld augmented reality tour of the Georgia Tech XR Makerspa
 A visitor holds an iPad up to the real lab. The screen shows the room through the camera and adds guidance and station information in place. The guided tour covers eight stops: the headset cabinet, SenseGlove Nova 2, Ultimaker 3D printers, an omnidirectional treadmill, a TRX V2 racing simulator, a UR7e robot arm, TurtleBot 4s and a Unitree Go2 robot dog.
 
 [Watch the short teaser video](https://www.youtube.com/watch?v=Qb8n1RlFBlY)
+
+[View the source on GitHub](https://github.com/bhaynes215/XR-Lab-Tour)
 
 ## My role
 

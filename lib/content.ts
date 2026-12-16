@@ -16,6 +16,8 @@ export type Entry = {
   role?: string;
   summary?: string;
   status?: string;
+  logo?: string;
+  logoReplacesFirst?: boolean;
   date?: string;
   draft?: boolean;
   order?: number;

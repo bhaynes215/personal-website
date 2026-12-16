@@ -18,7 +18,7 @@ export function Utilities() {
 
 export function Footer({ about = true }: { about?: boolean }) {
   return <footer>
-    {about && <Link href="/#about">Consistency Compounds</Link>}
+    {about && <Link href="/#about">About Me</Link>}
     <Link href="/contact" style={about ? undefined : { marginLeft: "auto" }}>Contact <Arrow /></Link>
   </footer>;
 }
