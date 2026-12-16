@@ -3,7 +3,7 @@ title: About Me
 ---
 Welcome to my personal website! My name is Brennan, and I’m a fourth-year Industrial Engineering undergraduate at Georgia Tech, graduating in December 2027.
 
-My time at Tech has introduced me to people from all walks of life, sparking a passion for exploration and pushing myself outside my comfort zone. That mindset is what led me to find my passion in fitness and the gym. After building myself up in the gym, I launched Rana.Liftzz, an Instagram page where I share fitness reels and training content. I also fought in an amateur boxing match and finished a half Ironman. Working out changed my life. It taught me discipline, resilience, and confidence. A major goal of mine is helping as many people as possible experience that same impact.
+My time at Tech has introduced me to people from all walks of life, sparking a drive to explore and push myself outside my comfort zone. That curiosity has led me to take on all kinds of experiences, from creating fitness content online and fighting in an amateur boxing match to traveling across South Korea. Pursuing a wide range of experiences is how I keep growing.
 
 Thanks for stopping by my website. I really hope you enjoy exploring my projects and experiences. Feel free to reach out by email. I’d love to connect.
 
