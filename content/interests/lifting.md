@@ -8,7 +8,7 @@ I’m an advanced lifter. I also make short films about my training and share th
 
 ## How the gym changed my life
 
-For a long time, I woke up hating how I looked and carried zero confidence. Eventually I hit a point where something had to change. That’s when I found the gym.
+For a long time, I woke up unhappy with how I looked and carried zero confidence. Eventually I hit a point where something had to change. That’s when I found the gym.
 
 Between ages 16 and 20, I went from 135 to 170 lbs. The gym met me at my lowest and rebuilt more than my body. Showing up every day rebuilt my confidence and showed me how progress compounds when you stay consistent.
 
@@ -16,7 +16,7 @@ Between ages 16 and 20, I went from 135 to 170 lbs. The gym met me at my lowest 
 
 *Age 16–20 transformation (135–170 lbs)*
 
-### My 5 laws of aesthetics
+### My 5 tips for aesthetic bodybuilding
 
 1. **Progressive overload:** Track your lifts and aim to beat your weight or reps each week so your body has a reason to grow.
 2. **Diet:** Training hard only shows if your nutrition matches it. Eat clean, stay consistent, and track if you need to.
