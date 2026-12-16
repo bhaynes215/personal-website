@@ -16,9 +16,9 @@ export function Utilities() {
   </nav>;
 }
 
-export function Footer() {
+export function Footer({ about = true }: { about?: boolean }) {
   return <footer>
-    <Link href="/about">Built Through Iteration</Link>
-    <Link href="/contact">Contact <Arrow /></Link>
+    {about && <Link href="/#about">Consistency Compounds</Link>}
+    <Link href="/contact" style={about ? undefined : { marginLeft: "auto" }}>Contact <Arrow /></Link>
   </footer>;
 }

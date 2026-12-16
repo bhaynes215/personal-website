@@ -96,7 +96,7 @@ footer { margin-top: auto; padding-block: 2.25vw 1.2vw; }
 .inside .mast nav { font-size: clamp(1rem, 1.5vw, 2rem); align-self: center; }
 .inside main { flex-grow: 1; }
 .inside footer { margin-top: 0; padding-block: 1.6rem; font-size: clamp(1rem, 1.8vw, 2.25rem); }
-.index-title, .story h1, .row h2, .empty h2, .next strong {
+.index-title, .story .story-title, .row h2, .empty h2, .next strong {
   font-family: var(--tight);
   font-weight: 805;
   line-height: .99;
@@ -147,7 +147,7 @@ footer { margin-top: auto; padding-block: 2.25vw 1.2vw; }
   padding-block: 3vw 8vw;
 }
 .story header { align-self: start; position: sticky; top: 2rem; }
-.story h1 { font-size: clamp(3.3rem, 7.1vw, 10rem); margin-left: -.04em; text-wrap: balance; overflow-wrap: anywhere; }
+.story .story-title { font-size: clamp(3.3rem, 7.1vw, 10rem); margin-left: -.04em; text-wrap: balance; overflow-wrap: anywhere; }
 .story header p, .story time {
   font-size: clamp(1.1rem, 1.9vw, 2.8rem);
   margin-top: .6em;
@@ -171,7 +171,16 @@ footer { margin-top: auto; padding-block: 2.25vw 1.2vw; }
 .prose :is(h2, h3) { font-weight: 740; letter-spacing: -.04em; line-height: 1.1; }
 .prose h2 { font-size: 1.8em; }
 .prose h2:not(:first-child) { margin-top: 2.1em; border-top: 1px solid; padding-top: .7em; }
-.prose img, .prose video { width: 100%; height: auto; display: block; }
+.prose video { width: 100%; height: auto; display: block; }
+.prose img { width: min(100%, 17rem); height: auto; display: block; }
+.prose p:has(img + img) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+  gap: .75rem;
+  max-width: 36rem;
+}
+.prose p:has(img + img) img { width: 100%; }
+.prose p:has(img) + p > em:only-child { display: block; font-size: .8em; line-height: 1.35; color: #515154; }
 .prose a { text-decoration: underline; }
 .prose pre { overflow: auto; padding: 1em; background: #e4e4e7; font-size: .87em; }
 .prompt {
@@ -283,7 +292,7 @@ a:focus-visible, .directory section:focus-within h2 { color: var(--red); }
   .row .arrow { grid-area: 1 / 2; width: 1.5rem; height: 1.5rem; }
   .story { display: block; padding-block: 2rem 4rem; }
   .story header { position: static; margin-bottom: 2rem; }
-  .story h1 { font-size: clamp(3.2rem, 14vw, 5rem); }
+  .story .story-title { font-size: clamp(3.2rem, 14vw, 5rem); }
   .prose h2 { font-size: 1.6em; }
   .back { margin-block: 1.5rem 2.6rem; }
   .crosslinks { font-size: clamp(.95rem,4.25vw,1.3rem); justify-content: space-between; flex-wrap: wrap; }
@@ -309,3 +318,10 @@ a:focus-visible, .directory section:focus-within h2 { color: var(--red); }
 .schedule dl:first-child > div:last-child, .schedule dl:last-child > div:first-child { color: var(--paper); background: var(--ink); }
 .schedule:not(:has(label:last-child input:checked)) dl:last-child,
 .schedule:has(label:last-child input:checked) dl:first-child { display: none; }
+
+.home-about { padding-inline: var(--gutter); }
+.home-about .story-title { font-size: clamp(2.4rem, 5.2vw, 7rem); overflow-wrap: normal; }
+@media (max-width: 700px) {
+  .home-about .story-title { font-size: clamp(2.6rem, 12.5vw, 4.5rem); }
+}
+.home-about .prose > p:first-child { font-size: 1.2em; line-height: 1.25; }

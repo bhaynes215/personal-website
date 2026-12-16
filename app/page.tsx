@@ -1,13 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import runner from "@/assets/plates/run.png";
-import { entries, mainSections, sections } from "@/lib/content";
+import { about, entries, mainSections, sections } from "@/lib/content";
 import { Arrow, Footer, Utilities } from "./shared";
+import { Article } from "./(inside)/article";
 
 export default function Home() {
-  return <div className="cover">
+  return <>
+  <div className="cover">
     <header className="mast">
-      <Link href="/about">Industrial Engineering at Georgia Tech</Link>
+      <Link href="/#about">Industrial Engineering at Georgia Tech</Link>
       <Utilities />
     </header>
     <main>
@@ -31,6 +33,10 @@ export default function Home() {
         </section>)}
       </nav>
     </main>
-    <Footer />
-  </div>;
+    <Footer about={false} />
+  </div>
+  <section id="about" className="home-about" aria-label="About">
+    <Article entry={about()} heading="h2" />
+  </section>
+  </>;
 }

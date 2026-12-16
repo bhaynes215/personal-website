@@ -42,7 +42,7 @@ Brennan already makes gym Reels. He can plan photography and gather product mate
 
 ## Brand Commitments
 
-“Built Through Iteration” connects physical training, engineering, software and personal growth. Engineer, builder and athlete are possible lenses, with no requirement to present them as separate identities. Durra’s philosophy is “Strength lies in community.”
+“Consistency Compounds” connects physical training, engineering, software and personal growth. Engineer, builder and athlete are possible lenses, with no requirement to present them as separate identities. Durra’s philosophy is “Strength lies in community.”
 
 The voice should be personal, mature, confident and precise. Use original photography in the finished site. Avoid generic motivational branding, gym gimmicks, stock images, decorative animation and unnecessary navigation.
 

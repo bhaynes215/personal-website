@@ -23,6 +23,13 @@ There are 29 open items in this snapshot. Run `npm run content` for the current 
 | Interests | Pick a training Reel or photo, add a lifting milestone or routine, tell a running story, and select a travel story and photo. |
 | Journal | Write a first entry if desired. The current template stays hidden while it’s marked as a draft. |
 
+## To do
+
+- Personalize the website more.
+- Add smooth transitions.
+- Add a stand-up comedy section.
+- Expand Travel.
+
 ## Before launch
 
 1. Review the draft first-person copy and replace or remove editorial prompts. Confirm which work details, media, and contact information are ready to share.

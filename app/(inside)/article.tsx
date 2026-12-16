@@ -8,10 +8,10 @@ export function Prompt({ children }: { children: ReactNode }) {
   return <span className="prompt">{children}</span>;
 }
 
-export function Article({ entry, children }: { entry: Entry; children?: ReactNode }) {
+export function Article({ entry, children, heading: Title = "h1" }: { entry: Entry; children?: ReactNode; heading?: "h1" | "h2" }) {
   return <article className="story">
     <header>
-      <h1>{entry.title}</h1>
+      <Title className="story-title">{entry.title}</Title>
       {entry.role && <p>{entry.role}</p>}
       {entry.status && <p className="status">{entry.status}</p>}
       {entry.date && <time dateTime={entry.date}>{entry.date}</time>}
@@ -27,7 +27,7 @@ export function Article({ entry, children }: { entry: Entry; children?: ReactNod
         },
         img: ({ src, alt }) => typeof src === 'string' ?
           <Image src={src} alt={alt ?? ''} width={1280} height={800}
-            sizes="(max-width: 760px) 100vw, 52vw" unoptimized={!src.startsWith('/')} /> : null,
+            sizes="(max-width: 760px) 70vw, 20vw" unoptimized={!src.startsWith('/')} /> : null,
       }}>{entry.body}</Markdown>
       {children}
     </div>
