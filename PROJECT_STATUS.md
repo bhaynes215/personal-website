@@ -5,9 +5,9 @@ The website is in development. The current local version has personalized conten
 ## What is built
 
 - A responsive Time Study homepage with equal prominence for Experience, Projects and Interests, followed by an About section. The running sequence is an AI-assisted reconstruction based on Brennan’s references.
-- Individual pages for Tesla, Brasfield & Gorrie, Anduril, Durra, XR Lab Tour, weightlifting, running and travel, plus About, Contact and a Journal index.
+- Individual pages for Tesla, Brasfield & Gorrie, Durra, XR Lab Tour, weightlifting, running and travel, plus About, Contact and a Journal index.
 - Personal introduction, Georgia Tech background, portrait and group photo. Fitness and travel stories include photos, a favorite Reel, training details, boxing, a half Ironman and a South Korea trip.
-- Experience descriptions with roles and dates. The current local edits add company logos and expand the Tesla story. Anduril is marked as upcoming.
+- Experience descriptions with roles and dates. The current local edits add company logos and expand the Tesla story.
 - A detailed XR Lab Tour case study and teaser video. Durra has current product screens, a calendar explanation and an illustrative scheduling demo. The case study says it is in TestFlight testing, with a planned January 2027 launch.
 - Email, LinkedIn, GitHub and Instagram links and a local résumé PDF. Content is editable in Markdown, with visible prompts where details are missing. See the [editing guide](README.md).
 - The original first pass passed Impeccable’s design review and browser checks from 320 to 1440 pixels. The [product brief](PRODUCT.md) and [design reference](DESIGN.md) record the direction.
@@ -26,7 +26,7 @@ The journal’s first entry is an unpublished draft. Write and publish it when r
 
 - Continue personalizing the site and expand the Travel section.
 - Add smooth transitions and a stand-up comedy section.
-- Review first-person copy, role details, dates, project claims and media before launch. Confirm that professional details and metrics are suitable for public sharing, and update Durra and Anduril statuses as needed.
+- Review first-person copy, role details, dates, project claims and media before launch. Confirm that professional details and metrics are suitable for public sharing, and update Durra’s status as needed.
 - Review the latest content, logos and layout on desktop and mobile. The earlier design review predates these changes.
 
 ## Before launch

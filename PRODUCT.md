@@ -24,7 +24,7 @@ Give people a reason to remember Brennan and follow his work. Give professional 
 
 Brennan studies Industrial Engineering at Georgia Tech with a concentration in Analytics and Data Science. He has worked on planning and simulation in construction and manufacturing. He also writes software, builds products and documents his training. What he learns in each setting can inform the others.
 
-- **Experience** covers engineering work at Tesla and Brasfield & Gorrie and an upcoming internship at Anduril. Explain the public problem, Brennan’s contribution, methods and lessons in each completed role.
+- **Experience** covers engineering work at Tesla and Brasfield & Gorrie. Explain the public problem, Brennan’s contribution, methods and lessons in each completed role.
 - **Projects** presents work he can explain firsthand, including XR Lab Tour and Durra. Give each project its own question, development story and supporting material.
 - **Interests** covers weightlifting, running, creating fitness content, human performance, entrepreneurship and international travel. Give personal stories room even when there is no professional takeaway.
 
@@ -49,7 +49,6 @@ The voice should be personal, mature, confident and precise. Use original photog
 ## Evidence on Hand
 
 - Brennan reports prior material flow engineering work at Tesla, including Optimus production line simulation and manufacturing process optimization. His Brasfield & Gorrie work involved planning, scheduling, analytics and construction simulation tools.
-- The Production Applications Engineering internship at Anduril is upcoming as of the brief. Reconfirm before publication.
 - XR Lab Tour is named but its scope, contribution and evidence are open.
 - For the Durra case study, Brennan initially designed for himself as an advanced lifter. When beginner and intermediate lifters described difficulty finding time to train, he added a calendar that automatically fits workouts around their schedules. Implementation, adoption and effects on training consistency remain undocumented.
 - Brennan confirms he makes gym Reels on Instagram at @rana.liftzz. Choose individual clips, training stories, photos and travel material with him before publishing.
