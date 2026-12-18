@@ -9,7 +9,7 @@ export function Arrow() {
 
 export function Utilities() {
   return <nav aria-label="More">
-    <Link href="/journal">Journal</Link>
+    <a href={site.github || "/contact#github"}>GitHub <Arrow /></a>
     <a href={site.instagram}>Instagram <Arrow /></a>
     <a href={site.linkedin || "/contact#linkedin"}>LinkedIn <Arrow /></a>
     <a href={site.resume || "/contact#resume"}>Résumé <Arrow /></a>
