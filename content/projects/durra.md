@@ -2,7 +2,6 @@
 title: Durra
 order: 1
 role: Founder and developer
-status: Prelaunch
 logo: /media/logos/durra.png
 summary: A fitness app to help people plan their training, track their progress, and build a social community around lifting.
 ---
