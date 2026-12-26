@@ -57,7 +57,7 @@ From 1000px up, the page is 1200px wide with two columns: section headings on th
 - **Top bar.** "BRH" on the homepage, where the full name sits just below. The full name on every other page.
 - **Rows.** Native `<details>` elements, so they need no client code. Title and logo on the left, role and status on the right. The plus turns into a close icon.
 - **Pills.** Bordered links to GitHub, Instagram, LinkedIn and the résumé, at least 44px tall.
-- **Photos.** Put several images in one Markdown paragraph to place them side by side. They keep their original shape and share one height. Four sit in one line and pair up on phones. Five split into two and three.
+- **Photos.** Put several images in one Markdown paragraph to place them side by side. They keep their original shape and share one height. Four sit in one line and pair up on phones. Five split into two and three. Seven make a collage: two, three, two. On phones the first of the middle three takes a full line.
 - **Portrait.** The first photo in `content/about.md`.
 
 ## Do's and Don'ts

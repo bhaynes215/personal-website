@@ -23,9 +23,10 @@ export function EntryMeta({ entry }: { entry: Entry }) {
   </span>;
 }
 
-/** Lays out photos that share a paragraph. Four sit in one line and pair up on phones; five split into two and three. */
+/** Lays out photos that share a paragraph. Four sit in one line and pair up on phones; five split into two and three; seven make a collage of two, three and two. */
 function Photos({ photos }: { photos: ReactNode[] }) {
-  const rows = photos.length > 3 ? [photos.slice(0, 2), photos.slice(2)] : [photos];
+  const rows = photos.length === 7 ? [photos.slice(0, 2), photos.slice(2, 5), photos.slice(5)]
+    : photos.length > 3 ? [photos.slice(0, 2), photos.slice(2)] : [photos];
   return <div className="photos" data-count={photos.length}>
     {rows.map((row, index) => <div className="photo-row" key={index}>{row}</div>)}
   </div>;

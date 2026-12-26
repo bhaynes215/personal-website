@@ -150,6 +150,8 @@ details .prose { padding: 1rem 1.5rem 2.25rem; }
   .hero { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
+  .photos[data-count="7"] .photo-row:nth-child(2) { flex-wrap: wrap; }
+  .photos[data-count="7"] .photo-row:nth-child(2) img:first-child { flex-basis: 100%; }
   .hero p { font-size: 1.125rem; margin-bottom: 1.5rem; }
   .prose img { border-radius: 12px; }
 }
