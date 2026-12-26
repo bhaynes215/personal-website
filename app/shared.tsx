@@ -20,7 +20,7 @@ export function Chevron() {
 export function Mast({ initials = false }: { initials?: boolean }) {
   return <header className="mast wrap">
     {initials
-      ? <Link href="/" className="initials" aria-label="BRH, Brennan Haynes home">BRH</Link>
+      ? <Link href="/" className="initials" aria-label="BH, Brennan Haynes home">BH</Link>
       : <Link href="/">Brennan Haynes</Link>}
     <nav aria-label="Explore">
       <Link href="/#about">About Me</Link>
