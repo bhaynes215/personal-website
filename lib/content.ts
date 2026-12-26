@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
+import { imageSize } from "image-size";
 import { parse } from "yaml";
 
 export const sections = {
@@ -17,7 +18,6 @@ export type Entry = {
   summary?: string;
   status?: string;
   logo?: string;
-  logoReplacesFirst?: boolean;
   date?: string;
   draft?: boolean;
   order?: number;
@@ -46,6 +46,20 @@ export function entries(folder: Section): Entry[] {
       : (a.order ?? 100) - (b.order ?? 100));
 }
 
+/** Reads an image's dimensions so photos keep their shape. Remote images fall back to 3:2. */
+export function mediaSize(src: string) {
+  if (!src.startsWith("/")) return { width: 1200, height: 800 };
+  const { width, height } = imageSize(readFileSync(path.join(process.cwd(), "public", src)));
+  return { width, height };
+}
+
+/** The first photo in about.md becomes the homepage portrait; the rest stay in the text. */
 export function about() {
-  return readEntry("", "about.md");
+  const entry = readEntry("", "about.md");
+  const photo = /!\[([^\]]*)\]\(([^)\s]+)\) */.exec(entry.body);
+  return {
+    ...entry,
+    body: photo ? entry.body.replace(photo[0], "") : entry.body,
+    portrait: photo && { alt: photo[1], src: photo[2], ...mediaSize(photo[2]) },
+  };
 }

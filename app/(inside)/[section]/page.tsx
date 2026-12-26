@@ -1,7 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { entries, sections, type Section } from "@/lib/content";
-import { Arrow } from "@/app/shared";
 import { EntryTitle, Prompt } from "../article";
 
 type Props = { params: Promise<{ section: Section }> };
@@ -16,19 +15,18 @@ export default async function Index({ params }: Props) {
   if (!Object.hasOwn(sections, section)) notFound();
   const items = entries(section);
   return <>
-    <h1 className="index-title">{sections[section]}</h1>
-    <div className="rows">
+    <h1 className="title">{sections[section]}</h1>
+    <div className="group">
       {items.map(item =>
         <Link className="row" href={'/' + section + '/' + item.slug} key={item.slug}>
           <h2><EntryTitle entry={item} /></h2>
-          <div>
-            {item.status && <span className="status">{item.status}</span>}
-            {item.date && <time dateTime={item.date}>{item.date}</time>}
+          <span className="meta">
             {section === 'projects'
               ? item.summary || <Prompt>Add a one-line project summary.</Prompt>
               : item.role || item.summary}
-          </div>
-          <Arrow />
+            {item.status && <span>{item.status}</span>}
+            {item.date && <time dateTime={item.date}>{item.date}</time>}
+          </span>
         </Link>
       )}
       {!items.length && (section === "journal" ?

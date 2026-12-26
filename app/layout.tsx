@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import site from "@/content/site.json";
-import "@fontsource-variable/inter";
-import "@fontsource-variable/inter-tight";
+import "@fontsource-variable/plus-jakarta-sans";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -11,5 +10,8 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en"><body>{children}</body></html>;
+  return <html lang="en"><body>
+    <a className="skip" href="#content">Skip to content</a>
+    {children}
+  </body></html>;
 }

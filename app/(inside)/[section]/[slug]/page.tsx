@@ -1,8 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { entries, sections, type Section } from "@/lib/content";
-import { Arrow } from "@/app/shared";
-import { Article } from "../../article";
+import { Chevron } from "@/app/shared";
+import { EntryMeta, EntryTitle, Prose } from "../../article";
 
 type Route = { section: Section; slug: string };
 type Props = { params: Promise<Route> };
@@ -29,12 +29,16 @@ export default async function Detail({ params }: Props) {
   const route = await params;
   const { section } = route;
   const { entry, next } = lookup(route);
-  return <>
-    <Link className="back" href={'/' + section}><Arrow /> {sections[section]}</Link>
-    <Article entry={entry} />
+  return <article>
+    <header className="story-head">
+      <Link className="back" href={'/' + section}><Chevron /> {sections[section]}</Link>
+      <h1 className="title"><EntryTitle entry={entry} /></h1>
+      <EntryMeta entry={entry} />
+    </header>
+    <Prose body={entry.body} />
     {next && <Link className="next" href={'/' + section + '/' + next.slug}>
       <span>Next in {sections[section]}</span>
-      <strong>{next.title} <Arrow /></strong>
+      <strong>{next.title}</strong>
     </Link>}
-  </>;
+  </article>;
 }

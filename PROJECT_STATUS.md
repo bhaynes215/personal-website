@@ -4,13 +4,13 @@ The website is in development. The current local version has personalized conten
 
 ## What is built
 
-- A responsive Time Study homepage with equal prominence for Experience, Projects and Interests, followed by an About section. The running sequence is an AI-assisted reconstruction based on Brennan’s references.
+- A minimal one-page homepage with a portrait header. Experience, Projects and Interests open in place, followed by About Me and Contact.
 - Individual pages for Tesla, Brasfield & Gorrie, Durra, XR Lab Tour, weightlifting, running and travel, plus About, Contact and a Journal index.
 - Personal introduction, Georgia Tech background, portrait and group photo. Fitness and travel stories include photos, a favorite Reel, training details, boxing, a half Ironman and a South Korea trip.
 - Experience descriptions with roles and dates. The current local edits add company logos and expand the Tesla story.
 - A detailed XR Lab Tour case study and teaser video. Durra has current product screens, a calendar explanation and an illustrative scheduling demo. The case study says it is in TestFlight testing, with a planned January 2027 launch.
 - Email, LinkedIn, GitHub and Instagram links and a local résumé PDF. Content is editable in Markdown, with visible prompts where details are missing. See the [editing guide](README.md).
-- The original first pass passed Impeccable’s design review and browser checks from 320 to 1440 pixels. The [product brief](PRODUCT.md) and [design reference](DESIGN.md) record the direction.
+- The [product brief](PRODUCT.md) and [design reference](DESIGN.md) record the direction.
 
 ## Content still needed
 

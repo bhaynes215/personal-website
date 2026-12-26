@@ -32,4 +32,6 @@ Between ages 16 and 20, I went from 135 to 170 lbs. The gym met me at my lowest 
 
 I fought in an amateur boxing match and finished a half Ironman.
 
-![Brennan in a boxing ring with his arm raised by the referee as a crowd watches](/media/boxing.webp) ![Brennan crossing the finish line of a half Ironman with both arms raised](/media/half-ironman.webp)
+![Brennan in a boxing ring with his arm raised by the referee as a crowd watches](/media/boxing.webp) ![Brennan with teammates and coaches inside a boxing ring](/media/boxing-gym-team.webp)
+
+![Brennan exiting the water in a wetsuit and green swim cap during Ironman 70.3](/media/ironman-swim.webp) ![Brennan running in black race kit during Ironman 70.3](/media/ironman-run.webp) ![Brennan crossing the finish line of a half Ironman with both arms raised](/media/half-ironman.webp) ![Brennan and a friend holding an Ironman 70.3 Augusta sign](/media/ironman-augusta.webp)

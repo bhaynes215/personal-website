@@ -23,10 +23,10 @@ Use a bare email address, full https profile URLs and your public site URL inclu
 
 Copy a file within its folder and give it a lowercase, hyphenated filename. Its filename becomes the URL slug. Keep the metadata between the two lines of three dashes. Set `order` to control listing order. Omit `status` when unnecessary. Use `##` for section headings. A project needs `title`, `role`, `order`, and `summary`. Journal entries use a quoted date like `"2026-12-15"` and `draft: true` while writing. Change to `draft: false` to publish. Restart the development server after adding files if the route list needs refreshing.
 
-Add a photograph, screenshot or diagram with `![Description for screen readers](/media/example.webp)`. Link a hosted walkthrough with `[Watch the walkthrough](https://example.com)`. Use descriptive captions and include a transcript for spoken media.
+Add a photograph, screenshot or diagram with `![Description for screen readers](/media/example.webp)`. Link a hosted walkthrough with `[Watch the walkthrough](https://example.com)`. Put several images in one paragraph to show them side by side. The first photo in `content/about.md` is the homepage portrait. Use descriptive captions and include a transcript for spoken media.
 
 ## Design files
 
-The approved personalized image is the visual reference. The standalone runner artwork in `assets/plates/run.png` is an AI-assisted reconstruction, not a recording of Brennan running. Keep PRODUCT.md, DESIGN.md, the Impeccable configuration, design tokens, surface briefs and any live config or critique exceptions in version control. Local review captures and mockups are excluded by Impeccable.
+See [DESIGN.md](DESIGN.md) for the current look. The runner artwork in `assets/plates/run.png` belonged to the previous homepage and is no longer used. Keep PRODUCT.md, DESIGN.md, the Impeccable configuration, design tokens, surface briefs and any live config or critique exceptions in version control. Local review captures and mockups are excluded by Impeccable.
 
 A standalone `[schedule]` paragraph embeds the optional Durra example. Remove that paragraph to omit the demo. The times are illustrative and do not call any product API.
