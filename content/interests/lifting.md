@@ -16,14 +16,6 @@ Between ages 16 and 20, I went from 135 to 170 lbs. The gym met me at my lowest 
 
 *Age 16–20 transformation (135–170 lbs)*
 
-### My 5 tips for aesthetic bodybuilding
-
-1. **Progressive overload:** Track your lifts and aim to beat your weight or reps each week so your body has a reason to grow.
-2. **Diet:** Training hard only shows if your nutrition matches it. Eat clean, stay consistent, and track if you need to.
-3. **Sleep:** Muscle is built during recovery, not in the gym. Aim for 7–9 hours a night.
-4. **Consistency:** Anyone can follow a split for a week or two. Real results come from showing up week after week, even on the days you don’t feel like it.
-5. **Train to failure:** Stop leaving reps in the tank at mild discomfort. Take your working sets to true failure and let recovery do the rest.
-
 ![Zyzz flexing in an Anytime Fitness shirt and sunglasses](/media/zyzz-anytime-og.webp) ![Brennan flexing in an Anytime Fitness shirt and sunglasses](/media/brennan-anytime.webp)
 
 *My gym inspo, Zyzz*
