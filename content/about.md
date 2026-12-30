@@ -3,7 +3,7 @@ title: About Me
 ---
 Welcome to my personal website! My name is Brennan, and I’m an Industrial Engineering undergraduate at Georgia Tech, graduating in December 2027.
 
-My time at Tech has introduced me to people from all walks of life, sparking a drive to explore and push myself outside my comfort zone. That curiosity has led me to take on all kinds of experiences, from creating fitness content online and fighting in an amateur boxing match, to even participating in a dating show. I like to think that pursuing a wide range of experiences is how I keep growing.
+My time at Tech has introduced me to people from all walks of life, sparking a drive to explore and push myself outside my comfort zone. That curiosity has led me to take on all kinds of experiences, from creating gym content online, fighting in a charity boxing match, to even solo-traveling Buenos Aires. I like to think that pursuing a wide range of experiences and learning about different cultures is how I can keep growing.
 
 Thanks for stopping by my website. I really hope you enjoy exploring my projects and experiences. Feel free to reach out by email. I’d love to connect.
 
